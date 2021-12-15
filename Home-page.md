@@ -1,0 +1,1 @@
+Home page, the user have the option to go to the account page or Appointment page
