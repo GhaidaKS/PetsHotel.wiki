@@ -1,0 +1,1 @@
+Appointment page, the user can view his appointment, also can add new appointment and pay for it.
