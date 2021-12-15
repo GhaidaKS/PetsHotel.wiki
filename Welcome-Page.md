@@ -1,0 +1,1 @@
+The welcome page gives the user two options (sign up, sign in) to enjoy with our services
