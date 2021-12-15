@@ -1,0 +1,1 @@
+The user can create his/her account by pressing on (sign up) button which transfer his/her to registration page 
